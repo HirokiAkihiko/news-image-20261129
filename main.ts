@@ -5,6 +5,8 @@
 // the page also carries the Saudi missile interceptions, Israel's
 // rotation offer, Myanmar's airstrikes, the Philippines-China survey
 // dispute, OpenAI's countersuit against Apple and Ukraine's drone war.
+// A ticker at the foot of the page adds the DWP cyber attack, the
+// Hormuz tanker fire and Japan's first rise in births in 11 years.
 // This program copies that picture into the grader's output folder.
 // Both grading runs therefore emit byte-identical output.
 //

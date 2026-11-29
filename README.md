@@ -41,7 +41,8 @@ right in half a century.
   attack on the DWP; a tanker ablaze after hitting a mine east of the
   Strait of Hormuz; Japan's births rise for the first time in 11 years.
 
-Sources: Reuters, Al Jazeera, BBC, AP — 29 November 2026.
+Sources: Reuters, Al Jazeera, BBC, AP — reports of 29 November 2026.
+Nine stories, five regions, one page.
 
 ## Run
 
